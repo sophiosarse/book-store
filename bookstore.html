@@ -1,0 +1,1113 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Book Releases & Best Sellers | BookStore Online</title>
+    <meta name="description" content="Discover new book releases, bestsellers, and personalized recommendations. Shop fiction, non-fiction, and children's books with fast delivery and great prices.">
+    <meta name="keywords" content="books, bookstore, new releases, bestsellers, fiction, non-fiction, children's books, online shopping">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="New Book Releases & Best Sellers | BookStore Online">
+    <meta property="og:description" content="Discover new book releases, bestsellers, and personalized recommendations. Shop fiction, non-fiction, and children's books with fast delivery and great prices.">
+
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito Sans', Arial, sans-serif;
+            background-color: #fffefe;
+            line-height: 1.6;
+            color: #0d0842;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        button {
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        input {
+            border: none;
+            outline: none;
+            font-family: inherit;
+        }
+
+        /* Layout components */
+        .main-container {
+            display: flex;
+            flex-direction: column;
+            gap: 76px;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            background-color: #fffefe;
+        }
+
+        .container-with-max-width {
+            width: 100%;
+            max-width: 1254px;
+            margin: 0 auto;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+
+        .header {
+            background-color: #ffffff;
+            padding: 8px 0;
+            width: 100%;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 26px 94px 0 90px;
+        }
+
+        .menu-icon {
+            width: 24px;
+            height: 18px;
+            margin-left: 6px;
+        }
+
+        .header-center {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+        }
+
+        .search-container {
+            position: relative;
+            width: 26%;
+            background-color: #eaeaea;
+            border-radius: 8px;
+            padding: 6px 16px 6px 46px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 16px;
+            height: 16px;
+        }
+
+        .search-input {
+            width: 100%;
+            background: transparent;
+            font-size: 16px;
+            color: #818181;
+        }
+
+        .header-actions {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .account-icon {
+            width: 18px;
+            height: 22px;
+        }
+
+        .favorite-icon {
+            width: 24px;
+            height: 20px;
+        }
+
+        .basket-btn {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background-color: #ffce1a;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 6px 34px 6px 54px;
+            border-radius: 8px;
+            margin-left: 40px;
+        }
+
+        .basket-icon {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Hero section */
+        .hero-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .hero-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            gap: 34px;
+            justify-content: flex-start;
+            align-items: flex-start;
+            flex: 1;
+            margin-left: 4px;
+        }
+
+        .hero-title {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 40px;
+            font-weight: 500;
+            line-height: 49px;
+            color: #0d0842;
+        }
+
+        .hero-description {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 19px;
+            color: #0d0842;
+            width: 60%;
+        }
+
+        .subscribe-btn {
+            background-color: #ffce1a;
+            color: #fffff7;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 6px 34px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 1px #feaf3819;
+        }
+
+        .hero-images {
+            position: relative;
+            width: 38%;
+            height: 378px;
+        }
+
+        .hero-image-1 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 56%;
+            height: 100%;
+            background-color: #dc4a5c;
+            border-radius: 3px;
+        }
+
+        .hero-image-2 {
+            position: absolute;
+            top: 8px;
+            right: 100px;
+            width: 64%;
+            height: auto;
+            background-color: #309794;
+            border-radius: 2px;
+        }
+
+        .hero-image-3 {
+            position: absolute;
+            top: 24px;
+            right: 0;
+            width: 44%;
+            height: auto;
+            background-color: #1e4470;
+            border-radius: 2px;
+        }
+
+        /* Top Sellers section */
+        .top-sellers {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            width: 100%;
+            margin-top: 84px;
+            padding: 0 6px;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+            line-height: 30px;
+            color: #0d0842;
+            margin-left: 10px;
+        }
+
+        .dropdown {
+            width: 14%;
+            background-color: #eaeaeae5;
+            border-radius: 8px;
+            padding: 6px 16px;
+            font-size: 16px;
+            color: #0d0842;
+            box-shadow: 0px 4px 150px #888888ff;
+            margin-left: 10px;
+        }
+
+        .products-slider {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            overflow-x: auto;
+            gap: 40px;
+            padding: 0 20px;
+            margin-bottom: 14px;
+        }
+
+        .product-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-width: 46%;
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 14px;
+            flex-shrink: 0;
+        }
+
+        .product-image {
+            width: 40%;
+            border-radius: 5px;
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+            width: 50%;
+            align-self: flex-end;
+        }
+
+        .product-title {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #0d0842;
+            margin-bottom: 14px;
+        }
+
+        .product-description {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 19px;
+            color: #0d074284;
+            width: 82%;
+            margin-bottom: 8px;
+        }
+
+        .product-pricing {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            margin-bottom: 22px;
+        }
+
+        .current-price {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 22px;
+            color: #0d0842;
+        }
+
+        .original-price {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 22px;
+            color: #6c6c6c;
+            margin-left: 26px;
+            padding: 10px 26px;
+        }
+
+        .add-to-basket-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: #ffce1a;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 6px 20px 6px 44px;
+            border-radius: 8px;
+        }
+
+        .basket-icon-small {
+            width: 20px;
+            height: 20px;
+        }
+
+        .next-slider-btn {
+            background-color: #ffffff;
+            border-radius: 18px;
+            padding: 14px;
+            box-shadow: 0px 4px 100px #888888ff;
+            width: 38px;
+            height: 38px;
+            margin-bottom: 98px;
+            margin-left: -22px;
+            align-self: flex-end;
+        }
+
+        /* Recommended section */
+        .recommended {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            margin-top: 80px;
+        }
+
+        .recommended-slider {
+            position: relative;
+            width: 100%;
+            overflow-x: auto;
+            margin: 0 10px 0 6px;
+        }
+
+        .recommended-content {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            gap: 40px;
+            padding: 6px;
+        }
+
+        /* News section */
+        .news-section {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+            margin-top: 120px;
+        }
+
+        .news-slider {
+            position: relative;
+            width: 100%;
+            height: 224px;
+            margin-left: 10px;
+        }
+
+        .news-card {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            background-color: #ffffff;
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 22px;
+            width: 100%;
+        }
+
+        .news-content {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            flex: 1;
+            padding: 10px;
+        }
+
+        .news-title {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 20px;
+            color: #0d0842;
+        }
+
+        .news-line {
+            width: 50px;
+            height: 2px;
+            background-color: #ffce1a;
+            margin-left: 10px;
+        }
+
+        .news-text {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 19px;
+            color: #0d0842;
+            width: 92%;
+            margin-left: 8px;
+        }
+
+        .news-image {
+            width: 20%;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #fffefe;
+            width: 100%;
+            margin-top: 158px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 140px;
+            width: 100%;
+        }
+
+        .footer-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .footer-left {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            width: 34%;
+            margin-left: 6px;
+        }
+
+        .footer-logo {
+            width: 96px;
+            height: 90px;
+        }
+
+        .footer-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .footer-link {
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 25px;
+            color: #0d0842;
+            text-decoration: none;
+        }
+
+        .footer-right {
+            display: flex;
+            flex-direction: column;
+            gap: 38px;
+            width: 36%;
+            align-self: flex-end;
+        }
+
+        .newsletter-text {
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 21px;
+            color: #0d0842;
+        }
+
+        .newsletter-form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .email-input {
+            flex: 1;
+            background-color: #ffffff;
+            border: 0 solid #ffce1a;
+            border-radius: 8px 0px 8px 0px;
+            padding: 6px 16px;
+            font-size: 16px;
+            font-weight: 700;
+            color: #6c6c6c7f;
+        }
+
+        .subscribe-footer-btn {
+            background-color: #ffce1a;
+            color: #fffff7;
+            font-size: 16px;
+            font-weight: 700;
+            padding: 6px 34px;
+            border-radius: 0px 8px 0px 8px;
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .footer-line {
+            width: 100%;
+            height: 1px;
+            background-color: #0d084219;
+        }
+
+        .footer-bottom-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            margin: 0 100px;
+        }
+
+        .footer-bottom-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 44%;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 14%;
+        }
+
+        .social-icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        .social-icon-small {
+            width: 22px;
+            height: 24px;
+        }
+
+        .social-icon-facebook {
+            width: 12px;
+            height: 22px;
+        }
+
+        /* Interactive states */
+        .basket-btn:hover {
+            background-color: #e6b800;
+            transform: scale(1.05);
+        }
+
+        .subscribe-btn:hover {
+            background-color: #e6b800;
+            transform: scale(1.05);
+        }
+
+        .add-to-basket-btn:hover {
+            background-color: #e6b800;
+            transform: scale(1.05);
+        }
+
+        .next-slider-btn:hover {
+            background-color: #f3f4f6;
+            transform: scale(1.05);
+        }
+
+        .footer-link:hover {
+            color: #2563eb;
+        }
+
+        button {
+            transition: all 0.3s ease-in-out;
+        }
+
+        button:focus {
+            outline: 2px solid #2563eb;
+            outline-offset: 2px;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+
+        /* Responsive media queries */
+        @media (max-width: 639px) {
+            .container-with-max-width {
+                padding-left: 8px;
+                padding-right: 8px;
+            }
+
+            .header-content {
+                margin: 16px 20px 0 20px;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .header-center {
+                flex-direction: column;
+                width: 100%;
+                gap: 16px;
+            }
+
+            .search-container {
+                width: 100%;
+            }
+
+            .header-actions {
+                gap: 16px;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                gap: 32px;
+            }
+
+            .hero-text {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .hero-title {
+                font-size: 28px;
+                line-height: 34px;
+            }
+
+            .hero-description {
+                width: 100%;
+                font-size: 14px;
+            }
+
+            .hero-images {
+                width: 100%;
+                height: 280px;
+            }
+
+            .dropdown {
+                width: 100%;
+            }
+
+            .product-card {
+                min-width: 90%;
+                flex-direction: column;
+                gap: 16px;
+            }
+
+            .product-image {
+                width: 100%;
+            }
+
+            .product-info {
+                width: 100%;
+                align-self: flex-start;
+            }
+
+            .product-description {
+                width: 100%;
+            }
+
+            .footer-main {
+                flex-direction: column;
+                gap: 40px;
+            }
+
+            .footer-left {
+                width: 100%;
+                margin-left: 0;
+            }
+
+            .footer-right {
+                width: 100%;
+            }
+
+            .footer-nav {
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .footer-bottom-content {
+                flex-direction: column;
+                gap: 24px;
+                margin: 0 20px;
+            }
+
+            .footer-bottom-nav {
+                width: 100%;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .social-icons {
+                width: 50%;
+            }
+        }
+
+        @media (min-width: 640px) {
+            .container-with-max-width {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+
+            .hero-title {
+                font-size: 32px;
+                line-height: 39px;
+            }
+
+            .product-card {
+                min-width: 45%;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 36px;
+                line-height: 44px;
+            }
+
+            .product-card {
+                min-width: 30%;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .container-with-max-width {
+                padding-left: 32px;
+                padding-right: 32px;
+            }
+
+            .hero-title {
+                font-size: 40px;
+                line-height: 49px;
+            }
+
+            .header-center {
+                flex-direction: row;
+            }
+
+            .hero-content {
+                flex-direction: row;
+            }
+
+            .product-card {
+                min-width: 46%;
+            }
+
+            .footer-main {
+                flex-direction: row;
+            }
+
+            .footer-bottom-content {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .hero-images {
+                width: 38%;
+            }
+        }
+    </style>
+
+    <script type="module" async src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fonlineboo9630back.builtwithrocket.new&_be=https%3A%2F%2Fappanalytics.rocket.new&_v=0.1.14"></script>
+    <script type="module" defer src="https://static.rocket.new/rocket-shot.js?v=0.0.2"></script>
+</head>
+<body>
+<main class="main-container">
+    <header class="header">
+        <div class="container-with-max-width">
+            <div class="header-content">
+                <img src="./images/menu.png" alt="Menu" class="menu-icon">
+
+                <div class="header-center">
+                    <div class="search-container">
+                        <img src="./images/search-icon.pnq" alt="Search" class="search-icon">
+                        <input type="search" class="search-input" placeholder="What are you looking for ?">
+                    </div>
+
+                    <div class="header-actions">
+                        <img src="./images/account.png" alt="Account" class="account-icon">
+                        <img src="./images/favorite.png" alt="Favorites" class="favorite-icon">
+                        <button class="basket-btn">
+                            <img src="./images/basket.png" alt="Basket" class="basket-icon">
+                            Basket
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="hero-section">
+        <div class="container-with-max-width">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">New Releases This Week</h1>
+                    <p class="hero-description">It's time to update your reading list with some of the latest and greatest releases in the literary world. From heart-pumping thrillers to captivating memoirs, this week's new releases offer something for everyone</p>
+                    <button class="subscribe-btn">Subscribe</button>
+                </div>
+
+                <div class="hero-images">
+                    <div class="hero-image-1">
+                        <img src="./images/book1.png" alt="Featured Book" style="width: 100%; height: 100%; object-fit: cover; border-radius: 3px;">
+                    </div>
+                    <div class="hero-image-2">
+                        <img src="./images/book2.png" alt="Featured Book" style="width: 100%; height: auto; border-radius: 2px;">
+                    </div>
+                    <div class="hero-image-3">
+                        <img src="./images/book3.png" alt="Featured Book" style="width: 100%; height: auto; border-radius: 2px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="top-sellers">
+        <div class="container-with-max-width">
+            <h2 class="section-title">Top Sellers</h2>
+            <select class="dropdown">
+                <option>Choose a genre</option>
+                <option>Fiction</option>
+                <option>Non-Fiction</option>
+                <option>Children's Books</option>
+            </select>
+
+            <div class="products-slider">
+                <div class="product-card">
+                    <img src="./images/book3.png" alt="The Time Has Come" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">The Time Has Come</h3>
+                        <p class="product-description">Lindbergh's Pharmacy is an Athens, Georgia, institution...</p>
+                        <div class="product-pricing">
+                            <span class="current-price">$ 27.89</span>
+                            <span class="original-price">$ 30.99</span>
+                        </div>
+                        <button class="add-to-basket-btn">
+                            <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                            Add to basket
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="./images/book1.png" alt="I Want a Better Catastrophe" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">I Want a Better Catastrophe...</h3>
+                        <p class="product-description">With global warming projected to rocket past the...</p>
+                        <div class="product-pricing">
+                            <span class="current-price">$ 26.99</span>
+                            <span class="original-price">$ 29.99</span>
+                        </div>
+                        <button class="add-to-basket-btn">
+                            <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                            Add to basket
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="./images/kill-me.png" alt="My Government" class="product-image">
+                    <div class="product-info">
+                        <h3 class="product-title">My Government....</h3>
+                        <p class="product-description">In the city, Trey meets up with a cast of characters....</p>
+                        <div class="product-pricing">
+                            <span class="current-price">$ 25.89</span>
+                            <span class="original-price">$ 27.99</span>
+                        </div>
+                        <button class="add-to-basket-btn">
+                            <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                            Add to basket
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <button class="next-slider-btn">
+                <img src="./images/arrow.png" alt="Next" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </section>
+    <section class="recommended">
+        <div class="container-with-max-width">
+            <h2 class="section-title">Recommended for you</h2>
+
+            <div class="recommended-slider">
+                <div class="recommended-content">
+                    <div class="product-card">
+                        <img src="./images/pride-and-protest.png" alt="Pride and Protest" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Pride and Protest</h3>
+                            <p class="product-description">A woman goes head-to-head with the CEO of...</p>
+                            <div class="product-pricing">
+                                <span class="current-price">$ 15.50</span>
+                                <span class="original-price">$ 18.50</span>
+                            </div>
+                            <button class="add-to-basket-btn">
+                                <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                                Add to basket
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./images/book2.png" alt="Forget a Mentor, Find" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">Forget a Mentor, Find...</h3>
+                            <p class="product-description">In this powerful yet practical book, economist and...</p>
+                            <div class="product-pricing">
+                                <span class="current-price">$ 29.99</span>
+                                <span class="original-price">$ 32.99</span>
+                            </div>
+                            <button class="add-to-basket-btn">
+                                <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                                Add to basket
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="./images/last-book.png" alt="The Midnight Library" class="product-image">
+                        <div class="product-info">
+                            <h3 class="product-title">The Midnight Library</h3>
+                            <p class="product-description">In The Midnight Library, Matt Haig's enchanting...</p>
+                            <div class="product-pricing">
+                                <span class="current-price">$ 24.99</span>
+                                <span class="original-price">$ 27.99</span>
+                            </div>
+                            <button class="add-to-basket-btn">
+                                <img src="./images/basket.png" alt="Add to basket" class="basket-icon-small">
+                                Add to basket
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="news-section">
+        <div class="container-with-max-width">
+            <h2 class="section-title">News</h2>
+
+            <div class="news-slider">
+                <div class="news-card">
+                    <div class="news-content">
+                        <h3 class="news-title">The Books You Need to Read in 2023</h3>
+                        <div class="news-line"></div>
+                        <p class="news-text">This is the blog we know you've all been waiting for. We present the top 10 titles for 2023 in fiction, non-fiction and children's books; a glorious mix of masterful storytelling, compelling subject matter and page-turning thrills...</p>
+                    </div>
+                    <img src="./images/photo-news.png" alt="Books 2023" class="news-image">
+                </div>
+
+                <div class="news-card">
+                    <div class="news-content">
+                        <h3 class="news-title">February's Best Children's Books</h3>
+                        <div class="news-line"></div>
+                        <p class="news-text">Some of the finest children's authors currently writing have books publishing this month, from Natasha Farrant to Elle McNicoll and from Tahereh Mafi to Harriet Muncaster. Across all areas and age ranges there are plenty of fantastic titles...</p>
+                    </div>
+                    <img src="./images/child.png" alt="Children's Books" class="news-image">
+                </div>
+            </div>
+
+            <button class="next-slider-btn">
+                <img src="./images/arrow.png" alt="Next" style="width: 100%; height: 100%;">
+            </button>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container-with-max-width">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-left">
+                        <img src="./images/logo.png" alt="BookStore Logo" class="footer-logo">
+                        <nav class="footer-nav">
+                            <a href="#" class="footer-link">About</a>
+                            <a href="#" class="footer-link">Features</a>
+                            <a href="#" class="footer-link">Pricing</a>
+                            <a href="#" class="footer-link">Gallery</a>
+                            <a href="#" class="footer-link">Team</a>
+                        </nav>
+                    </div>
+
+                    <div class="footer-right">
+                        <p class="newsletter-text">Subscribe to stay tuned for new product and latest updates. Let's do it!</p>
+                        <form class="newsletter-form">
+                            <input type="email" class="email-input" placeholder="Enter your email address">
+                            <button type="submit" class="subscribe-footer-btn">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-line"></div>
+                    <div class="footer-bottom-content">
+                        <nav class="footer-bottom-nav">
+                            <a href="#" class="footer-link">Privacy Policy</a>
+                            <a href="#" class="footer-link">Terms of Use</a>
+                            <a href="#" class="footer-link">Sales and Refunds</a>
+                            <a href="#" class="footer-link">Legal</a>
+                        </nav>
+
+                        <div class="social-icons">
+                            <img src="./images/instagram.png" alt="Instagram" class="social-icon">
+                            <img src="./images/google.png" alt="Google" class="social-icon-small">
+                            <img src="./images/facebook.png" alt="Facebook" class="social-icon-facebook">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</main>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const sliders = document.querySelectorAll('.products-slider, .recommended-content');
+
+        sliders.forEach(slider => {
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+
+            slider.addEventListener('mousedown', (e) => {
+                isDown = true;
+                startX = e.pageX - slider.offsetLeft;
+                scrollLeft = slider.scrollLeft;
+            });
+
+            slider.addEventListener('mouseleave', () => {
+                isDown = false;
+            });
+
+            slider.addEventListener('mouseup', () => {
+                isDown = false;
+            });
+
+            slider.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - slider.offsetLeft;
+                const walk = (x - startX) * 2;
+                slider.scrollLeft = scrollLeft - walk;
+            });
+        });
+
+        const nextButtons = document.querySelectorAll('.next-slider-btn');
+        nextButtons.forEach((btn, index) => {
+            btn.addEventListener('click', () => {
+                const slider = sliders[index];
+                if (slider) {
+                    slider.scrollLeft += 300;
+                }
+            });
+        });
+    });
+</script>
+</body>
+</html>
